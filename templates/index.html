@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarPrice | AI-Powered Price Predictor</title>
+    
+    <!-- External Assets -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- No inline styling needed, handled by robust media queries and responsive grid in style.css -->
+</head>
+<body id="body">
+    
+    <div class="nav-header">
+        <a href="/marketplace" class="nav-link">Marketplace</a>
+        <a href="/marketplace/post" class="nav-link">Sell Your Car</a>
+    </div>
+
+    <main class="main-container">
+        <div class="glass-card" id="card">
+            <!-- Header Section -->
+            <header class="header">
+                <h1>CarPrice AI</h1>
+                <p class="subtitle">Predict market value in seconds using top-tier machine learning models and real-world data.</p>
+            </header>
+
+            <!-- Input Form -->
+            <form id="predictForm" onsubmit="return false;" autocomplete="off">
+                <div class="form-grid">
+                    <!-- Company Selection -->
+                    <div class="input-group">
+                        <label for="company">Company</label>
+                        <select id="company" name="company" required>
+                            <option value="" disabled selected>Select Company</option>
+                            {% for company in companies %}
+                            <option value="{{ company }}">{{ company }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <!-- Model Selection -->
+                    <div class="input-group">
+                        <label for="name">Car Model</label>
+                        <select id="name" name="name" required>
+                            <option value="" disabled selected>Select Company First</option>
+                        </select>
+                    </div>
+
+                    <!-- Fuel Type Selection -->
+                    <div class="input-group">
+                        <label for="fuel_type">Fuel Type</label>
+                        <select id="fuel_type" name="fuel_type" required>
+                            <option value="" disabled selected>Select Model First</option>
+                        </select>
+                    </div>
+
+                    <!-- Year Selection -->
+                    <div class="input-group">
+                        <label for="year">Purchase Year</label>
+                        <select id="year" name="year" required>
+                            <option value="" disabled selected>Select Model First</option>
+                        </select>
+                    </div>
+
+                    <!-- Kms Driven -->
+                    <div class="input-group full-width">
+                        <label for="kms_driven">Kms Driven</label>
+                        <input type="number" id="kms_driven" name="kms_driven" placeholder="e.g. 50000" required>
+                    </div>
+                </div>
+
+                <!-- Action Button -->
+                <button type="button" class="predict-btn" id="predictBtn">
+                    <span id="btnText">Analyze Market Value</span>
+                    <span id="btnLoader" style="display: none;">Scanning Data...</span>
+                </button>
+            </form>
+
+            <!-- Prediction Result -->
+            <div class="result-container" id="predictionRow">
+                <p class="result-label">Estimated Resale Value</p>
+                <div class="result-value" id="predictionText">₹ --</div>
+            </div>
+        </div>
+    </main>
+
+    <!-- UI Logic & Intelligence -->
+    <script>
+        // 1. Mouse Tracking & 3D Tilt Effect
+        const card = document.getElementById('card');
+        const body = document.getElementById('body');
+
+        document.addEventListener('mousemove', (e) => {
+            const x = (e.clientX / window.innerWidth) * 100;
+            const y = (e.clientY / window.innerHeight) * 100;
+            
+            body.style.setProperty('--mouse-x', `${x}%`);
+            body.style.setProperty('--mouse-y', `${y}%`);
+        });
+
+        // 2. Intelligent Selection Chain (Company -> Model -> Fuel)
+        const companySelect = document.getElementById('company');
+        const modelSelect = document.getElementById('name');
+        const fuelSelect = document.getElementById('fuel_type');
+        const yearSelect = document.getElementById('year');
+
+        companySelect.addEventListener('change', async () => {
+            const company = companySelect.value;
+            modelSelect.innerHTML = '<option value="" disabled selected>Loading Models...</option>';
+            fuelSelect.innerHTML = '<option value="" disabled selected>Select Model First</option>';
+            yearSelect.innerHTML = '<option value="" disabled selected>Select Model First</option>';
+            
+            const response = await fetch(`/get_models?company=${encodeURIComponent(company)}`);
+            const json = await response.json();
+            const models = json.data.models;
+            
+            modelSelect.innerHTML = '<option value="" disabled selected>Select Model</option>';
+            models.forEach(model => {
+                const opt = document.createElement('option');
+                opt.value = model;
+                opt.textContent = model;
+                modelSelect.appendChild(opt);
+            });
+        });
+
+        modelSelect.addEventListener('change', async () => {
+            const model = modelSelect.value;
+            fuelSelect.innerHTML = '<option value="" disabled selected>Loading...</option>';
+            yearSelect.innerHTML = '<option value="" disabled selected>Loading...</option>';
+            
+            // 1. Fetch Fuel Types
+            const fuelRes = await fetch(`/get_fuel_types?model=${encodeURIComponent(model)}`);
+            const fuelJson = await fuelRes.json();
+            const fuels = fuelJson.data.fuel_types;
+
+            fuelSelect.innerHTML = '<option value="" disabled selected>Select Fuel Type</option>';
+            fuels.forEach(fuel => {
+                const opt = document.createElement('option');
+                opt.value = fuel;
+                opt.textContent = fuel;
+                fuelSelect.appendChild(opt);
+            });
+
+            // 2. Fetch Valid Production Years
+            const yearRes = await fetch(`/get_years?model=${encodeURIComponent(model)}`);
+            const yearJson = await yearRes.json();
+            const years = yearJson.data.years;
+
+            yearSelect.innerHTML = '<option value="" disabled selected>Select Purchase Year</option>';
+            years.forEach(year => {
+                const opt = document.createElement('option');
+                opt.value = year;
+                opt.textContent = year;
+                yearSelect.appendChild(opt);
+            });
+        });
+
+        // 3. Prediction Execution
+        document.getElementById('predictBtn').addEventListener('click', () => {
+            const form = document.getElementById('predictForm');
+            if (!form.checkValidity()) {
+                form.reportValidity();
+                return;
+            }
+
+            const btnText = document.getElementById('btnText');
+            const btnLoader = document.getElementById('btnLoader');
+            const resultRow = document.getElementById('predictionRow');
+            const resultText = document.getElementById('predictionText');
+
+            // UI State: Loading
+            btnText.style.display = 'none';
+            btnLoader.style.display = 'inline-block';
+            card.style.opacity = '0.9';
+
+            const formData = new FormData(form);
+            const xhr = new XMLHttpRequest();
+            xhr.open('POST', '/predict', true);
+            
+            xhr.onload = function() {
+                // UI State: Complete
+                btnText.style.display = 'inline-block';
+                btnLoader.style.display = 'none';
+                card.style.opacity = '1';
+
+                if (xhr.status === 200) {
+                    const json = JSON.parse(xhr.responseText);
+                    const price = json.data.estimated_price;
+                    
+                    const formattedPrice = new Intl.NumberFormat('en-IN', {
+                        style: 'currency',
+                        currency: 'INR',
+                        maximumFractionDigits: 0
+                    }).format(price);
+                    
+                    resultRow.style.display = 'block';
+                    resultText.innerHTML = formattedPrice;
+                    
+                    // Smooth scroll to result
+                    window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+                } else {
+                    try {
+                        const errJson = JSON.parse(xhr.responseText);
+                        resultText.innerHTML = errJson.message || "Error analyzing data.";
+                    } catch(e) {
+                        resultText.innerHTML = "Error analyzing data.";
+                    }
+                    resultRow.style.display = 'block';
+                }
+            };
+
+            xhr.onerror = () => {
+                btnText.style.display = 'inline-block';
+                btnLoader.style.display = 'none';
+                alert("Critical network error.");
+            };
+
+            xhr.send(formData);
+        });
+    </script>
+</body>
+</html>

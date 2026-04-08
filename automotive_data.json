@@ -1,0 +1,3383 @@
+{
+    "registry": {
+        "Maruti": {
+            "Wagon R": {
+                "fuels": [
+                    "Petrol",
+                    "CNG",
+                    "LPG"
+                ],
+                "years": [
+                    1999,
+                    2025
+                ],
+                "full_name": "Maruti Suzuki Wagon R"
+            },
+            "Swift": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "CNG"
+                ],
+                "years": [
+                    2005,
+                    2025
+                ],
+                "full_name": "Maruti Suzuki Swift"
+            },
+            "Ertiga": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "CNG"
+                ],
+                "years": [
+                    2012,
+                    2025
+                ],
+                "full_name": "Maruti Suzuki Ertiga"
+            },
+            "Alto": {
+                "fuels": [
+                    "Petrol",
+                    "CNG",
+                    "LPG"
+                ],
+                "years": [
+                    2000,
+                    2025
+                ],
+                "full_name": "Maruti Suzuki Alto"
+            },
+            "Dzire": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "CNG"
+                ],
+                "years": [
+                    2008,
+                    2025
+                ],
+                "full_name": "Maruti Suzuki Dzire"
+            },
+            "Baleno": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "CNG"
+                ],
+                "years": [
+                    2015,
+                    2025
+                ],
+                "full_name": "Maruti Suzuki Baleno"
+            },
+            "Fronx": {
+                "fuels": [
+                    "Petrol",
+                    "CNG"
+                ],
+                "years": [
+                    2023,
+                    2025
+                ],
+                "full_name": "Maruti Suzuki Fronx"
+            },
+            "Grand Vitara": {
+                "fuels": [
+                    "Petrol",
+                    "Hybrid",
+                    "CNG"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Maruti Suzuki Grand Vitara"
+            },
+            "Brezza": {
+                "fuels": [
+                    "Petrol",
+                    "CNG"
+                ],
+                "years": [
+                    2016,
+                    2025
+                ],
+                "full_name": "Maruti Suzuki Brezza"
+            },
+            "XL6": {
+                "fuels": [
+                    "Petrol",
+                    "CNG"
+                ],
+                "years": [
+                    2019,
+                    2025
+                ],
+                "full_name": "Maruti Suzuki XL6"
+            },
+            "Celerio": {
+                "fuels": [
+                    "Petrol",
+                    "CNG"
+                ],
+                "years": [
+                    2014,
+                    2025
+                ],
+                "full_name": "Maruti Suzuki Celerio"
+            },
+            "Ignis": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2017,
+                    2025
+                ],
+                "full_name": "Maruti Suzuki Ignis"
+            },
+            "Jimny": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2023,
+                    2025
+                ],
+                "full_name": "Maruti Suzuki Jimny"
+            },
+            "Invicto": {
+                "fuels": [
+                    "Hybrid"
+                ],
+                "years": [
+                    2023,
+                    2025
+                ],
+                "full_name": "Maruti Suzuki Invicto"
+            },
+            "S-Presso": {
+                "fuels": [
+                    "Petrol",
+                    "CNG"
+                ],
+                "years": [
+                    2019,
+                    2025
+                ],
+                "full_name": "Maruti Suzuki S-Presso"
+            },
+            "A-Star": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2008,
+                    2013
+                ],
+                "full_name": "Maruti Suzuki A-Star"
+            },
+            "S-Cross": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2015,
+                    2022
+                ],
+                "full_name": "Maruti Suzuki S-Cross"
+            },
+            "800": {
+                "fuels": [
+                    "Petrol",
+                    "LPG"
+                ],
+                "years": [
+                    1983,
+                    2014
+                ],
+                "full_name": "Maruti Suzuki 800"
+            },
+            "Zen": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "LPG"
+                ],
+                "years": [
+                    1993,
+                    2006
+                ],
+                "full_name": "Maruti Suzuki Zen"
+            },
+            "Ritz": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2009,
+                    2017
+                ],
+                "full_name": "Maruti Suzuki Ritz"
+            },
+            "Gypsy": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    1985,
+                    2019
+                ],
+                "full_name": "Maruti Suzuki Gypsy"
+            },
+            "Omni": {
+                "fuels": [
+                    "Petrol",
+                    "CNG",
+                    "LPG"
+                ],
+                "years": [
+                    1984,
+                    2019
+                ],
+                "full_name": "Maruti Suzuki Omni"
+            },
+            "Eeco": {
+                "fuels": [
+                    "Petrol",
+                    "CNG"
+                ],
+                "years": [
+                    2010,
+                    2025
+                ],
+                "full_name": "Maruti Suzuki Eeco"
+            }
+        },
+        "Hyundai": {
+            "Creta": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2015,
+                    2025
+                ],
+                "full_name": "Hyundai Creta"
+            },
+            "Venue": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2019,
+                    2025
+                ],
+                "full_name": "Hyundai Venue"
+            },
+            "i20": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2008,
+                    2025
+                ],
+                "full_name": "Hyundai i20"
+            },
+            "i10": {
+                "fuels": [
+                    "Petrol",
+                    "LPG"
+                ],
+                "years": [
+                    2007,
+                    2017
+                ],
+                "full_name": "Hyundai i10"
+            },
+            "Grand i10": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "CNG"
+                ],
+                "years": [
+                    2013,
+                    2025
+                ],
+                "full_name": "Hyundai Grand i10"
+            },
+            "Santro": {
+                "fuels": [
+                    "Petrol",
+                    "CNG",
+                    "LPG"
+                ],
+                "years": [
+                    1998,
+                    2022
+                ],
+                "full_name": "Hyundai Santro"
+            },
+            "Verna": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2006,
+                    2025
+                ],
+                "full_name": "Hyundai Verna"
+            },
+            "Aura": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "CNG"
+                ],
+                "years": [
+                    2020,
+                    2025
+                ],
+                "full_name": "Hyundai Aura"
+            },
+            "Alcazar": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2021,
+                    2025
+                ],
+                "full_name": "Hyundai Alcazar"
+            },
+            "Tucson": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2005,
+                    2025
+                ],
+                "full_name": "Hyundai Tucson"
+            },
+            "Santa Fe": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2010,
+                    2017
+                ],
+                "full_name": "Hyundai Santa Fe"
+            },
+            "Eon": {
+                "fuels": [
+                    "Petrol",
+                    "LPG"
+                ],
+                "years": [
+                    2011,
+                    2019
+                ],
+                "full_name": "Hyundai Eon"
+            },
+            "Ioniq 5": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2023,
+                    2025
+                ],
+                "full_name": "Hyundai Ioniq 5"
+            },
+            "Exter": {
+                "fuels": [
+                    "Petrol",
+                    "CNG"
+                ],
+                "years": [
+                    2023,
+                    2025
+                ],
+                "full_name": "Hyundai Exter"
+            },
+            "Kona Electric": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2019,
+                    2024
+                ],
+                "full_name": "Hyundai Kona Electric"
+            },
+            "Xcent": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "CNG"
+                ],
+                "years": [
+                    2014,
+                    2020
+                ],
+                "full_name": "Hyundai Xcent"
+            },
+            "Elantra": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2004,
+                    2022
+                ],
+                "full_name": "Hyundai Elantra"
+            },
+            "Accent": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    1999,
+                    2013
+                ],
+                "full_name": "Hyundai Accent"
+            },
+            "Getz": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2004,
+                    2010
+                ],
+                "full_name": "Hyundai Getz"
+            }
+        },
+        "Tata": {
+            "Nexon": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "Electric",
+                    "CNG"
+                ],
+                "years": [
+                    2017,
+                    2025
+                ],
+                "full_name": "Tata Nexon"
+            },
+            "Nexon EV": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2020,
+                    2025
+                ],
+                "full_name": "Tata Nexon EV"
+            },
+            "Tiago": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "CNG",
+                    "Electric"
+                ],
+                "years": [
+                    2016,
+                    2025
+                ],
+                "full_name": "Tata Tiago"
+            },
+            "Tiago EV": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Tata Tiago EV"
+            },
+            "Tigor": {
+                "fuels": [
+                    "Petrol",
+                    "CNG",
+                    "Electric"
+                ],
+                "years": [
+                    2017,
+                    2025
+                ],
+                "full_name": "Tata Tigor"
+            },
+            "Tigor EV": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2019,
+                    2025
+                ],
+                "full_name": "Tata Tigor EV"
+            },
+            "Punch": {
+                "fuels": [
+                    "Petrol",
+                    "CNG",
+                    "Electric"
+                ],
+                "years": [
+                    2021,
+                    2025
+                ],
+                "full_name": "Tata Punch"
+            },
+            "Punch EV": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2024,
+                    2025
+                ],
+                "full_name": "Tata Punch EV"
+            },
+            "Curvv": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "Electric"
+                ],
+                "years": [
+                    2024,
+                    2025
+                ],
+                "full_name": "Tata Curvv"
+            },
+            "Safari": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    1998,
+                    2025
+                ],
+                "full_name": "Tata Safari"
+            },
+            "Harrier": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2019,
+                    2025
+                ],
+                "full_name": "Tata Harrier"
+            },
+            "Altroz": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "CNG"
+                ],
+                "years": [
+                    2020,
+                    2025
+                ],
+                "full_name": "Tata Altroz"
+            },
+            "Indica": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    1998,
+                    2018
+                ],
+                "full_name": "Tata Indica"
+            },
+            "Indigo": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2002,
+                    2018
+                ],
+                "full_name": "Tata Indigo"
+            },
+            "Nano": {
+                "fuels": [
+                    "Petrol",
+                    "CNG"
+                ],
+                "years": [
+                    2009,
+                    2018
+                ],
+                "full_name": "Tata Nano"
+            },
+            "Sumo": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    1994,
+                    2019
+                ],
+                "full_name": "Tata Sumo"
+            },
+            "Aria": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2010,
+                    2017
+                ],
+                "full_name": "Tata Aria"
+            },
+            "Hexa": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2017,
+                    2020
+                ],
+                "full_name": "Tata Hexa"
+            },
+            "Bolt": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2014,
+                    2019
+                ],
+                "full_name": "Tata Bolt"
+            },
+            "Zest": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2014,
+                    2019
+                ],
+                "full_name": "Tata Zest"
+            }
+        },
+        "Toyota": {
+            "Innova": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol",
+                    "Hybrid"
+                ],
+                "years": [
+                    2005,
+                    2025
+                ],
+                "full_name": "Toyota Innova"
+            },
+            "Innova Crysta": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2016,
+                    2025
+                ],
+                "full_name": "Toyota Innova Crysta"
+            },
+            "Innova Hycross": {
+                "fuels": [
+                    "Petrol",
+                    "Hybrid"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Toyota Innova Hycross"
+            },
+            "Fortuner": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2009,
+                    2025
+                ],
+                "full_name": "Toyota Fortuner"
+            },
+            "Legender": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2021,
+                    2025
+                ],
+                "full_name": "Toyota Legender"
+            },
+            "Glanza": {
+                "fuels": [
+                    "Petrol",
+                    "CNG"
+                ],
+                "years": [
+                    2019,
+                    2025
+                ],
+                "full_name": "Toyota Glanza"
+            },
+            "Camry": {
+                "fuels": [
+                    "Hybrid"
+                ],
+                "years": [
+                    2002,
+                    2025
+                ],
+                "full_name": "Toyota Camry"
+            },
+            "Corolla Altis": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2003,
+                    2020
+                ],
+                "full_name": "Toyota Corolla Altis"
+            },
+            "Etios": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2010,
+                    2020
+                ],
+                "full_name": "Toyota Etios"
+            },
+            "Etios Liva": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2011,
+                    2020
+                ],
+                "full_name": "Toyota Etios Liva"
+            },
+            "Yaris": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2018,
+                    2021
+                ],
+                "full_name": "Toyota Yaris"
+            },
+            "Urban Cruiser": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2020,
+                    2022
+                ],
+                "full_name": "Toyota Urban Cruiser"
+            },
+            "Urban Cruiser Hyryder": {
+                "fuels": [
+                    "Petrol",
+                    "Hybrid",
+                    "CNG"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Toyota Urban Cruiser Hyryder"
+            },
+            "Taisor": {
+                "fuels": [
+                    "Petrol",
+                    "CNG"
+                ],
+                "years": [
+                    2024,
+                    2025
+                ],
+                "full_name": "Toyota Taisor"
+            },
+            "Hilux": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Toyota Hilux"
+            },
+            "Vellfire": {
+                "fuels": [
+                    "Hybrid"
+                ],
+                "years": [
+                    2020,
+                    2025
+                ],
+                "full_name": "Toyota Vellfire"
+            },
+            "Land Cruiser LC300": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2023,
+                    2025
+                ],
+                "full_name": "Toyota Land Cruiser LC300"
+            },
+            "Land Cruiser Prado": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2004,
+                    2018
+                ],
+                "full_name": "Toyota Land Cruiser Prado"
+            },
+            "Qualis": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2000,
+                    2005
+                ],
+                "full_name": "Toyota Qualis"
+            }
+        },
+        "Mahindra": {
+            "XUV700": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2021,
+                    2025
+                ],
+                "full_name": "Mahindra XUV700"
+            },
+            "Mahindra Thar": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2010,
+                    2025
+                ],
+                "full_name": "Mahindra Thar"
+            },
+            "ROXX": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2024,
+                    2025
+                ],
+                "full_name": "Mahindra Thar ROXX"
+            },
+            "Scorpio": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2002,
+                    2025
+                ],
+                "full_name": "Mahindra Scorpio"
+            },
+            "Scorpio N": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Mahindra Scorpio N"
+            },
+            "Scorpio Classic": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Mahindra Scorpio Classic"
+            },
+            "Bolero": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2000,
+                    2025
+                ],
+                "full_name": "Mahindra Bolero"
+            },
+            "Bolero Neo": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2021,
+                    2025
+                ],
+                "full_name": "Mahindra Bolero Neo"
+            },
+            "XUV 3XO": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2024,
+                    2025
+                ],
+                "full_name": "Mahindra XUV 3XO"
+            },
+            "XUV300": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2019,
+                    2024
+                ],
+                "full_name": "Mahindra XUV300"
+            },
+            "XUV500": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2011,
+                    2021
+                ],
+                "full_name": "Mahindra XUV500"
+            },
+            "XUV400 EV": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2023,
+                    2025
+                ],
+                "full_name": "Mahindra XUV400 EV"
+            },
+            "Marazzo": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2018,
+                    2024
+                ],
+                "full_name": "Mahindra Marazzo"
+            },
+            "Alturas G4": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2018,
+                    2022
+                ],
+                "full_name": "Mahindra Alturas G4"
+            },
+            "KUV100": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2016,
+                    2023
+                ],
+                "full_name": "Mahindra KUV100"
+            },
+            "TUV300": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2015,
+                    2021
+                ],
+                "full_name": "Mahindra TUV300"
+            },
+            "Verito": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol",
+                    "Electric"
+                ],
+                "years": [
+                    2012,
+                    2020
+                ],
+                "full_name": "Mahindra Verito"
+            },
+            "Jeep": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    1980,
+                    2010
+                ],
+                "full_name": "Mahindra Jeep"
+            },
+            "Xylo": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2009,
+                    2019
+                ],
+                "full_name": "Mahindra Xylo"
+            },
+            "Quanto": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2012,
+                    2016
+                ],
+                "full_name": "Mahindra Quanto"
+            }
+        },
+        "Honda": {
+            "City": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "Hybrid"
+                ],
+                "years": [
+                    1998,
+                    2025
+                ],
+                "full_name": "Honda City"
+            },
+            "Amaze": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2013,
+                    2025
+                ],
+                "full_name": "Honda Amaze"
+            },
+            "Elevate": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2023,
+                    2025
+                ],
+                "full_name": "Honda Elevate"
+            },
+            "Civic": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2006,
+                    2021
+                ],
+                "full_name": "Honda Civic"
+            },
+            "Jazz": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2009,
+                    2023
+                ],
+                "full_name": "Honda Jazz"
+            },
+            "WR-V": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2017,
+                    2023
+                ],
+                "full_name": "Honda WR-V"
+            },
+            "CR-V": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2003,
+                    2021
+                ],
+                "full_name": "Honda CR-V"
+            },
+            "Accord": {
+                "fuels": [
+                    "Petrol",
+                    "Hybrid"
+                ],
+                "years": [
+                    2001,
+                    2020
+                ],
+                "full_name": "Honda Accord"
+            },
+            "Brio": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2011,
+                    2019
+                ],
+                "full_name": "Honda Brio"
+            },
+            "Mobilio": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2014,
+                    2017
+                ],
+                "full_name": "Honda Mobilio"
+            },
+            "BR-V": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2016,
+                    2020
+                ],
+                "full_name": "Honda BR-V"
+            }
+        },
+        "Ford": {
+            "EcoSport": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2013,
+                    2021
+                ],
+                "full_name": "Ford EcoSport"
+            },
+            "Endeavour": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2003,
+                    2021
+                ],
+                "full_name": "Ford Endeavour"
+            },
+            "Figo": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2010,
+                    2021
+                ],
+                "full_name": "Ford Figo"
+            },
+            "Aspire": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2015,
+                    2021
+                ],
+                "full_name": "Ford Aspire"
+            },
+            "Freestyle": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2018,
+                    2021
+                ],
+                "full_name": "Ford Freestyle"
+            },
+            "Mustang": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2016,
+                    2021
+                ],
+                "full_name": "Ford Mustang"
+            },
+            "Ikon": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    1999,
+                    2011
+                ],
+                "full_name": "Ford Ikon"
+            },
+            "Fiesta": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2005,
+                    2015
+                ],
+                "full_name": "Ford Fiesta"
+            },
+            "Fusion": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2004,
+                    2010
+                ],
+                "full_name": "Ford Fusion"
+            }
+        },
+        "Skoda": {
+            "Kushaq": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2021,
+                    2025
+                ],
+                "full_name": "Skoda Kushaq"
+            },
+            "Slavia": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Skoda Slavia"
+            },
+            "Octavia": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2002,
+                    2023
+                ],
+                "full_name": "Skoda Octavia"
+            },
+            "Superb": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2004,
+                    2025
+                ],
+                "full_name": "Skoda Superb"
+            },
+            "Kodiaq": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2017,
+                    2025
+                ],
+                "full_name": "Skoda Kodiaq"
+            },
+            "Rapid": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2011,
+                    2021
+                ],
+                "full_name": "Skoda Rapid"
+            },
+            "Fabia": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2008,
+                    2013
+                ],
+                "full_name": "Skoda Fabia"
+            },
+            "Yeti": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2010,
+                    2017
+                ],
+                "full_name": "Skoda Yeti"
+            },
+            "Laura": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2005,
+                    2013
+                ],
+                "full_name": "Skoda Laura"
+            }
+        },
+        "Volkswagen": {
+            "Virtus": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Volkswagen Virtus"
+            },
+            "Taigun": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2021,
+                    2025
+                ],
+                "full_name": "Volkswagen Taigun"
+            },
+            "Tiguan": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2017,
+                    2025
+                ],
+                "full_name": "Volkswagen Tiguan"
+            },
+            "Polo": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2010,
+                    2022
+                ],
+                "full_name": "Volkswagen Polo"
+            },
+            "Vento": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2010,
+                    2022
+                ],
+                "full_name": "Volkswagen Vento"
+            },
+            "Jetta": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2008,
+                    2018
+                ],
+                "full_name": "Volkswagen Jetta"
+            },
+            "Ameo": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2016,
+                    2020
+                ],
+                "full_name": "Volkswagen Ameo"
+            },
+            "Passat": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2007,
+                    2020
+                ],
+                "full_name": "Volkswagen Passat"
+            },
+            "Beetle": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2009,
+                    2018
+                ],
+                "full_name": "Volkswagen Beetle"
+            }
+        },
+        "Nissan": {
+            "Magnite": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2020,
+                    2025
+                ],
+                "full_name": "Nissan Magnite"
+            },
+            "Kicks": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2019,
+                    2023
+                ],
+                "full_name": "Nissan Kicks"
+            },
+            "Sunny": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2011,
+                    2020
+                ],
+                "full_name": "Nissan Sunny"
+            },
+            "Terrano": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2013,
+                    2020
+                ],
+                "full_name": "Nissan Terrano"
+            },
+            "Micra": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2010,
+                    2020
+                ],
+                "full_name": "Nissan Micra"
+            },
+            "Micra Active": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2013,
+                    2020
+                ],
+                "full_name": "Nissan Micra Active"
+            },
+            "Teana": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2007,
+                    2014
+                ],
+                "full_name": "Nissan Teana"
+            },
+            "X-Trail": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2004,
+                    2014
+                ],
+                "full_name": "Nissan X-Trail"
+            },
+            "GTR": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2016,
+                    2023
+                ],
+                "full_name": "Nissan GTR"
+            }
+        },
+        "Renault": {
+            "Kwid": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2015,
+                    2025
+                ],
+                "full_name": "Renault Kwid"
+            },
+            "Triber": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2019,
+                    2025
+                ],
+                "full_name": "Renault Triber"
+            },
+            "Kiger": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2021,
+                    2025
+                ],
+                "full_name": "Renault Kiger"
+            },
+            "Duster": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2012,
+                    2022
+                ],
+                "full_name": "Renault Duster"
+            },
+            "Captur": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2017,
+                    2020
+                ],
+                "full_name": "Renault Captur"
+            },
+            "Lodgy": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2015,
+                    2020
+                ],
+                "full_name": "Renault Lodgy"
+            },
+            "Pulse": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2012,
+                    2017
+                ],
+                "full_name": "Renault Pulse"
+            },
+            "Scala": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2012,
+                    2017
+                ],
+                "full_name": "Renault Scala"
+            },
+            "Fluence": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2011,
+                    2017
+                ],
+                "full_name": "Renault Fluence"
+            },
+            "Koleos": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2011,
+                    2017
+                ],
+                "full_name": "Renault Koleos"
+            }
+        },
+        "Jeep": {
+            "Compass": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2017,
+                    2025
+                ],
+                "full_name": "Jeep Compass"
+            },
+            "Meridian": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Jeep Meridian"
+            },
+            "Wrangler": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2016,
+                    2025
+                ],
+                "full_name": "Jeep Wrangler"
+            },
+            "Grand Cherokee": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2016,
+                    2025
+                ],
+                "full_name": "Jeep Grand Cherokee"
+            }
+        },
+        "Audi": {
+            "A3": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2014,
+                    2021
+                ],
+                "full_name": "Audi A3"
+            },
+            "A4": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2008,
+                    2025
+                ],
+                "full_name": "Audi A4"
+            },
+            "A6": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2009,
+                    2025
+                ],
+                "full_name": "Audi A6"
+            },
+            "A8": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2011,
+                    2025
+                ],
+                "full_name": "Audi A8"
+            },
+            "Q2": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2020,
+                    2023
+                ],
+                "full_name": "Audi Q2"
+            },
+            "Q3": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2012,
+                    2025
+                ],
+                "full_name": "Audi Q3"
+            },
+            "Q5": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2009,
+                    2025
+                ],
+                "full_name": "Audi Q5"
+            },
+            "Q7": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2006,
+                    2025
+                ],
+                "full_name": "Audi Q7"
+            },
+            "Q8": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2020,
+                    2025
+                ],
+                "full_name": "Audi Q8"
+            },
+            "e-tron": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2021,
+                    2025
+                ],
+                "full_name": "Audi e-tron"
+            },
+            "RS5": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2011,
+                    2024
+                ],
+                "full_name": "Audi RS5"
+            },
+            "RS7": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2014,
+                    2024
+                ],
+                "full_name": "Audi RS7"
+            },
+            "R8": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2009,
+                    2023
+                ],
+                "full_name": "Audi R8"
+            }
+        },
+        "BMW": {
+            "2 Series": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2020,
+                    2025
+                ],
+                "full_name": "BMW 2 Series"
+            },
+            "3 Series": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2000,
+                    2025
+                ],
+                "full_name": "BMW 3 Series"
+            },
+            "5 Series": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2000,
+                    2025
+                ],
+                "full_name": "BMW 5 Series"
+            },
+            "6 Series": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2004,
+                    2024
+                ],
+                "full_name": "BMW 6 Series"
+            },
+            "7 Series": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2000,
+                    2025
+                ],
+                "full_name": "BMW 7 Series"
+            },
+            "8 Series": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2019,
+                    2025
+                ],
+                "full_name": "BMW 8 Series"
+            },
+            "X1": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2010,
+                    2025
+                ],
+                "full_name": "BMW X1"
+            },
+            "X3": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2004,
+                    2025
+                ],
+                "full_name": "BMW X3"
+            },
+            "X4": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2019,
+                    2024
+                ],
+                "full_name": "BMW X4"
+            },
+            "X5": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    1999,
+                    2025
+                ],
+                "full_name": "BMW X5"
+            },
+            "X6": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2008,
+                    2024
+                ],
+                "full_name": "BMW X6"
+            },
+            "X7": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2019,
+                    2025
+                ],
+                "full_name": "BMW X7"
+            },
+            "Z4": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2009,
+                    2025
+                ],
+                "full_name": "BMW Z4"
+            },
+            "iX": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2021,
+                    2025
+                ],
+                "full_name": "BMW iX"
+            },
+            "i4": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "BMW i4"
+            },
+            "i7": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2023,
+                    2025
+                ],
+                "full_name": "BMW i7"
+            },
+            "M2": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2018,
+                    2025
+                ],
+                "full_name": "BMW M2"
+            },
+            "M3": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2000,
+                    2025
+                ],
+                "full_name": "BMW M3"
+            },
+            "M4": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2014,
+                    2025
+                ],
+                "full_name": "BMW M4"
+            },
+            "M5": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2000,
+                    2025
+                ],
+                "full_name": "BMW M5"
+            }
+        },
+        "Mercedes-Benz": {
+            "A-Class": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2013,
+                    2025
+                ],
+                "full_name": "Mercedes-Benz A-Class"
+            },
+            "B-Class": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2012,
+                    2019
+                ],
+                "full_name": "Mercedes-Benz B-Class"
+            },
+            "C-Class": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2000,
+                    2025
+                ],
+                "full_name": "Mercedes-Benz C-Class"
+            },
+            "E-Class": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    1995,
+                    2025
+                ],
+                "full_name": "Mercedes-Benz E-Class"
+            },
+            "S-Class": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "Hybrid"
+                ],
+                "years": [
+                    1995,
+                    2025
+                ],
+                "full_name": "Mercedes-Benz S-Class"
+            },
+            "CLA": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2014,
+                    2020
+                ],
+                "full_name": "Mercedes-Benz CLA"
+            },
+            "CLS": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2005,
+                    2023
+                ],
+                "full_name": "Mercedes-Benz CLS"
+            },
+            "GLA": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2014,
+                    2025
+                ],
+                "full_name": "Mercedes-Benz GLA"
+            },
+            "GLB": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Mercedes-Benz GLB"
+            },
+            "GLC": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2016,
+                    2025
+                ],
+                "full_name": "Mercedes-Benz GLC"
+            },
+            "GLE": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2015,
+                    2025
+                ],
+                "full_name": "Mercedes-Benz GLE"
+            },
+            "GLS": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2013,
+                    2025
+                ],
+                "full_name": "Mercedes-Benz GLS"
+            },
+            "G-Class": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2011,
+                    2025
+                ],
+                "full_name": "Mercedes-Benz G-Class"
+            },
+            "EQC": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2020,
+                    2023
+                ],
+                "full_name": "Mercedes-Benz EQC"
+            },
+            "EQS": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Mercedes-Benz EQS"
+            },
+            "EQB": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Mercedes-Benz EQB"
+            },
+            "AMG GT": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2015,
+                    2025
+                ],
+                "full_name": "Mercedes-Benz AMG GT"
+            }
+        },
+        "Land Rover": {
+            "Range Rover": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol",
+                    "Hybrid"
+                ],
+                "years": [
+                    1995,
+                    2025
+                ],
+                "full_name": "Range Rover"
+            },
+            "Range Rover Sport": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2005,
+                    2025
+                ],
+                "full_name": "Range Rover Sport"
+            },
+            "Range Rover Velar": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2018,
+                    2025
+                ],
+                "full_name": "Range Rover Velar"
+            },
+            "Range Rover Evoque": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2011,
+                    2025
+                ],
+                "full_name": "Range Rover Evoque"
+            },
+            "Defender": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol",
+                    "Hybrid"
+                ],
+                "years": [
+                    2020,
+                    2025
+                ],
+                "full_name": "Defender"
+            },
+            "Discovery": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2004,
+                    2025
+                ],
+                "full_name": "Discovery"
+            },
+            "Discovery Sport": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2015,
+                    2025
+                ],
+                "full_name": "Discovery Sport"
+            },
+            "Freelander 2": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2007,
+                    2014
+                ],
+                "full_name": "Freelander 2"
+            }
+        },
+        "Jaguar": {
+            "XE": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2015,
+                    2021
+                ],
+                "full_name": "Jaguar XE"
+            },
+            "XF": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2008,
+                    2025
+                ],
+                "full_name": "Jaguar XF"
+            },
+            "XJ": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2003,
+                    2019
+                ],
+                "full_name": "Jaguar XJ"
+            },
+            "F-Pace": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2016,
+                    2025
+                ],
+                "full_name": "Jaguar F-Pace"
+            },
+            "E-Pace": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2018,
+                    2023
+                ],
+                "full_name": "Jaguar E-Pace"
+            },
+            "I-Pace": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2021,
+                    2025
+                ],
+                "full_name": "Jaguar I-Pace"
+            },
+            "F-Type": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2013,
+                    2024
+                ],
+                "full_name": "Jaguar F-Type"
+            }
+        },
+        "Volvo": {
+            "S60": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2011,
+                    2023
+                ],
+                "full_name": "Volvo S60"
+            },
+            "S90": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2016,
+                    2025
+                ],
+                "full_name": "Volvo S90"
+            },
+            "XC40": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "Electric"
+                ],
+                "years": [
+                    2018,
+                    2025
+                ],
+                "full_name": "Volvo XC40"
+            },
+            "XC60": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol"
+                ],
+                "years": [
+                    2009,
+                    2025
+                ],
+                "full_name": "Volvo XC60"
+            },
+            "XC90": {
+                "fuels": [
+                    "Diesel",
+                    "Petrol",
+                    "Hybrid"
+                ],
+                "years": [
+                    2002,
+                    2025
+                ],
+                "full_name": "Volvo XC90"
+            },
+            "V40": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2013,
+                    2019
+                ],
+                "full_name": "Volvo V40"
+            },
+            "V90": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2017,
+                    2021
+                ],
+                "full_name": "Volvo V90"
+            }
+        },
+        "Porsche": {
+            "718": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2016,
+                    2025
+                ],
+                "full_name": "Porsche 718"
+            },
+            "911": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    1995,
+                    2025
+                ],
+                "full_name": "Porsche 911"
+            },
+            "Taycan": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2020,
+                    2025
+                ],
+                "full_name": "Porsche Taycan"
+            },
+            "Panamera": {
+                "fuels": [
+                    "Petrol",
+                    "Hybrid"
+                ],
+                "years": [
+                    2009,
+                    2025
+                ],
+                "full_name": "Porsche Panamera"
+            },
+            "Macan": {
+                "fuels": [
+                    "Petrol",
+                    "Electric"
+                ],
+                "years": [
+                    2014,
+                    2025
+                ],
+                "full_name": "Porsche Macan"
+            },
+            "Cayenne": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "Hybrid"
+                ],
+                "years": [
+                    2003,
+                    2025
+                ],
+                "full_name": "Porsche Cayenne"
+            },
+            "Boxster": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    1997,
+                    2016
+                ],
+                "full_name": "Porsche Boxster"
+            },
+            "Cayman": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2006,
+                    2016
+                ],
+                "full_name": "Porsche Cayman"
+            }
+        },
+        "Ferrari": {
+            "Roma": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2020,
+                    2025
+                ],
+                "full_name": "Ferrari Roma"
+            },
+            "296 GTB": {
+                "fuels": [
+                    "Hybrid"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Ferrari 296 GTB"
+            },
+            "SF90": {
+                "fuels": [
+                    "Hybrid"
+                ],
+                "years": [
+                    2019,
+                    2025
+                ],
+                "full_name": "Ferrari SF90"
+            },
+            "812": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2017,
+                    2024
+                ],
+                "full_name": "Ferrari 812"
+            },
+            "Purosangue": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2023,
+                    2025
+                ],
+                "full_name": "Ferrari Purosangue"
+            },
+            "Portofino": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2018,
+                    2023
+                ],
+                "full_name": "Ferrari Portofino"
+            },
+            "F8": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2019,
+                    2023
+                ],
+                "full_name": "Ferrari F8"
+            },
+            "488": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2015,
+                    2019
+                ],
+                "full_name": "Ferrari 488"
+            },
+            "458": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2010,
+                    2015
+                ],
+                "full_name": "Ferrari 458"
+            }
+        },
+        "Lamborghini": {
+            "Urus": {
+                "fuels": [
+                    "Petrol",
+                    "Hybrid"
+                ],
+                "years": [
+                    2018,
+                    2025
+                ],
+                "full_name": "Lamborghini Urus"
+            },
+            "Huracan": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2014,
+                    2024
+                ],
+                "full_name": "Lamborghini Huracan"
+            },
+            "Revuelto": {
+                "fuels": [
+                    "Hybrid"
+                ],
+                "years": [
+                    2023,
+                    2025
+                ],
+                "full_name": "Lamborghini Revuelto"
+            },
+            "Aventador": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2011,
+                    2022
+                ],
+                "full_name": "Lamborghini Aventador"
+            },
+            "Gallardo": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2004,
+                    2014
+                ],
+                "full_name": "Lamborghini Gallardo"
+            }
+        },
+        "Rolls-Royce": {
+            "Phantom": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2003,
+                    2025
+                ],
+                "full_name": "Rolls-Royce Phantom"
+            },
+            "Ghost": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2010,
+                    2025
+                ],
+                "full_name": "Rolls-Royce Ghost"
+            },
+            "Cullinan": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2018,
+                    2025
+                ],
+                "full_name": "Rolls-Royce Cullinan"
+            },
+            "Spectre": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2023,
+                    2025
+                ],
+                "full_name": "Rolls-Royce Spectre"
+            },
+            "Dawn": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2016,
+                    2023
+                ],
+                "full_name": "Rolls-Royce Dawn"
+            },
+            "Wraith": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2013,
+                    2023
+                ],
+                "full_name": "Rolls-Royce Wraith"
+            }
+        },
+        "Bentley": {
+            "Continental GT": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2003,
+                    2025
+                ],
+                "full_name": "Bentley Continental GT"
+            },
+            "Flying Spur": {
+                "fuels": [
+                    "Petrol",
+                    "Hybrid"
+                ],
+                "years": [
+                    2005,
+                    2025
+                ],
+                "full_name": "Bentley Flying Spur"
+            },
+            "Bentayga": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "Hybrid"
+                ],
+                "years": [
+                    2016,
+                    2025
+                ],
+                "full_name": "Bentley Bentayga"
+            },
+            "Mulsanne": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2010,
+                    2020
+                ],
+                "full_name": "Bentley Mulsanne"
+            }
+        },
+        "BYD": {
+            "Atto 3": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Atto 3"
+            },
+            "Seal": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2024,
+                    2025
+                ],
+                "full_name": "Seal"
+            },
+            "e6": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2021,
+                    2025
+                ],
+                "full_name": "e6"
+            }
+        },
+        "Kia": {
+            "Seltos": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2019,
+                    2025
+                ],
+                "full_name": "Kia Seltos"
+            },
+            "Sonet": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2020,
+                    2025
+                ],
+                "full_name": "Kia Sonet"
+            },
+            "Carens": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Kia Carens"
+            },
+            "Carnival": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2020,
+                    2025
+                ],
+                "full_name": "Kia Carnival"
+            },
+            "EV6": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2022,
+                    2025
+                ],
+                "full_name": "Kia EV6"
+            },
+            "EV9": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2024,
+                    2025
+                ],
+                "full_name": "Kia EV9"
+            }
+        },
+        "MG": {
+            "Hector": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "Hybrid"
+                ],
+                "years": [
+                    2019,
+                    2025
+                ],
+                "full_name": "MG Hector"
+            },
+            "Hector Plus": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2020,
+                    2025
+                ],
+                "full_name": "MG Hector Plus"
+            },
+            "Astor": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2021,
+                    2025
+                ],
+                "full_name": "MG Astor"
+            },
+            "ZS EV": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2020,
+                    2025
+                ],
+                "full_name": "MG ZS EV"
+            },
+            "Gloster": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2020,
+                    2025
+                ],
+                "full_name": "MG Gloster"
+            },
+            "Comet EV": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2023,
+                    2025
+                ],
+                "full_name": "MG Comet EV"
+            },
+            "Windsor EV": {
+                "fuels": [
+                    "Electric"
+                ],
+                "years": [
+                    2024,
+                    2025
+                ],
+                "full_name": "MG Windsor EV"
+            }
+        },
+        "Chevrolet": {
+            "Beat": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "LPG"
+                ],
+                "years": [
+                    2010,
+                    2017
+                ],
+                "full_name": "Chevrolet Beat"
+            },
+            "Cruze": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2009,
+                    2017
+                ],
+                "full_name": "Chevrolet Cruze"
+            },
+            "Spark": {
+                "fuels": [
+                    "Petrol",
+                    "LPG"
+                ],
+                "years": [
+                    2007,
+                    2015
+                ],
+                "full_name": "Chevrolet Spark"
+            },
+            "Sail": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2013,
+                    2017
+                ],
+                "full_name": "Chevrolet Sail"
+            },
+            "Enjoy": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2013,
+                    2017
+                ],
+                "full_name": "Chevrolet Enjoy"
+            },
+            "Tavera": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2004,
+                    2017
+                ],
+                "full_name": "Chevrolet Tavera"
+            },
+            "Captiva": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2008,
+                    2016
+                ],
+                "full_name": "Chevrolet Captiva"
+            },
+            "Optra": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2003,
+                    2013
+                ],
+                "full_name": "Chevrolet Optra"
+            }
+        },
+        "Fiat": {
+            "Punto": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2009,
+                    2018
+                ],
+                "full_name": "Fiat Punto"
+            },
+            "Linea": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2009,
+                    2018
+                ],
+                "full_name": "Fiat Linea"
+            },
+            "Avventura": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2014,
+                    2018
+                ],
+                "full_name": "Fiat Avventura"
+            },
+            "Palio": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    2001,
+                    2010
+                ],
+                "full_name": "Fiat Palio"
+            },
+            "Abarth Punto": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2015,
+                    2018
+                ],
+                "full_name": "Fiat Abarth Punto"
+            }
+        },
+        "Mitsubishi": {
+            "Pajero Sport": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2012,
+                    2019
+                ],
+                "full_name": "Mitsubishi Pajero Sport"
+            },
+            "Lancer": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    1998,
+                    2012
+                ],
+                "full_name": "Mitsubishi Lancer"
+            },
+            "Outlander": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2008,
+                    2019
+                ],
+                "full_name": "Mitsubishi Outlander"
+            },
+            "Montero": {
+                "fuels": [
+                    "Diesel"
+                ],
+                "years": [
+                    2006,
+                    2018
+                ],
+                "full_name": "Mitsubishi Montero"
+            },
+            "Cedia": {
+                "fuels": [
+                    "Petrol"
+                ],
+                "years": [
+                    2006,
+                    2013
+                ],
+                "full_name": "Mitsubishi Cedia"
+            }
+        },
+        "Hindustan": {
+            "Ambassador": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel",
+                    "CNG",
+                    "LPG"
+                ],
+                "years": [
+                    1958,
+                    2014
+                ],
+                "full_name": "Ambassador"
+            },
+            "Contessa": {
+                "fuels": [
+                    "Petrol",
+                    "Diesel"
+                ],
+                "years": [
+                    1984,
+                    2002
+                ],
+                "full_name": "Contessa"
+            }
+        }
+    },
+    "calibration": {
+        "premium_models": {
+            "Curvv": 16.5,
+            "Nexon EV": 15.5,
+            "Punch EV": 12.5,
+            "Thar ROXX": 19.5,
+            "XUV700": 22.0,
+            "XUV 3XO": 12.5,
+            "Seltos": 15.0,
+            "EV6": 65.0,
+            "ZS EV": 24.0,
+            "Windsor EV": 16.0,
+            "Innova Hycross": 28.0,
+            "Land Cruiser LC300": 210.0,
+            "Ioniq 5": 55.0,
+            "Q7": 135.0,
+            "Q5": 85.0,
+            "A6": 95.0,
+            "A4": 75.0,
+            "A8": 165.0,
+            "e-tron": 135.0,
+            "X5": 125.0,
+            "X3": 95.0,
+            "5 Series": 92.0,
+            "3 Series": 78.0,
+            "7 Series": 195.0,
+            "i7": 255.0,
+            "i4": 95.0,
+            "GLE": 140.0,
+            "GLC": 105.0,
+            "E-Class": 110.0,
+            "C-Class": 82.0,
+            "S-Class": 285.0,
+            "EQS": 215.0,
+            "911": 275.0,
+            "Cayenne": 195.0,
+            "Taycan": 220.0,
+            "Roma": 510.0,
+            "296 GTB": 620.0,
+            "Purosangue": 1250.0,
+            "Urus": 540.0,
+            "Huracan": 480.0,
+            "Revuelto": 1400.0,
+            "Ghost": 950.0,
+            "Phantom": 1500.0,
+            "Cullinan": 1100.0,
+            "Continental GT": 680.0,
+            "Bentayga": 750.0,
+            "Defender": 135.0,
+            "Vellfire": 145.0,
+            "Fortuner": 55.0,
+            "Scorpio N": 24.0,
+            "Thar": 18.0
+        },
+        "constants": {
+            "depreciation_per_100k_kms": 0.1,
+            "depreciation_per_year": 0.08,
+            "current_benchmark_year": 2025,
+            "fuel_premiums": {
+                "Electric": 1.25,
+                "Hybrid": 1.15,
+                "CNG": 1.05
+            },
+            "modernity_premium_start_year": 2021,
+            "modernity_base_multiplier": 1.05,
+            "modernity_step_multiplier": 0.02,
+            "fuel_model_mapping": {
+                "Electric": "Petrol",
+                "Hybrid": "Petrol",
+                "CNG": "LPG"
+            },
+            "inference_fallbacks": {
+                "company": "Maruti",
+                "name": "Maruti Suzuki Swift"
+            },
+            "valuation_mix": {
+                "ml_weight": 0.3,
+                "calibration_weight": 0.7
+            },
+            "default_fuels": [
+                "Petrol",
+                "Diesel",
+                "CNG",
+                "Electric"
+            ],
+            "default_start_year": 1995,
+            "default_end_year": 2025
+        }
+    }
+}

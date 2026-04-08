@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace | CarPrice AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        
+        .marketplace-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+            width: 100%; /* Take full width of container */
+        }
+        
+        .car-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 1.5rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .car-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.2);
+            border-color: rgba(99, 102, 241, 0.4);
+        }
+        
+        .car-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: #f8fafc;
+        }
+        
+        .car-price {
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+        
+        .car-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.8rem;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        .detail-item strong {
+            display: block;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #6366f1;
+            margin-bottom: 0.2rem;
+        }
+        
+        .contact-btn {
+            display: block;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            padding: 0.8rem;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-btn:hover {
+            background: rgba(99, 102, 241, 0.2);
+            border-color: #6366f1;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 3rem;
+            color: var(--text-secondary);
+            font-size: 1.2rem;
+        }
+        
+        /* Make container wider for marketplace */
+        @media (min-width: 1024px) {
+            .main-container {
+                max-width: 1200px;
+            }
+        }
+    </style>
+</head>
+<body id="body">
+
+    <div class="nav-header">
+        <a href="/" class="nav-link">Predictor</a>
+        <a href="/marketplace/post" class="nav-link">Sell Your Car</a>
+    </div>
+
+    <main class="main-container">
+        <div class="glass-card" id="card">
+            <!-- Header Section -->
+            <header class="header">
+                <h1>Premium Marketplace</h1>
+                <p class="subtitle">Explore high-quality cars listed directly by verified sellers.</p>
+            </header>
+
+            <!-- Marketplace Grid -->
+            {% if listings %}
+            <div class="marketplace-grid">
+                {% for car in listings %}
+                <div class="car-card">
+                    {% if car.photo_filename %}
+                    <div class="car-image-container" style="margin-bottom: 1rem; border-radius: 12px; overflow: hidden; height: 180px; background: rgba(255, 255, 255, 0.05);">
+                        <img src="{{ url_for('static', filename='uploads/' + car.photo_filename) }}" alt="{{ car.car_model }}" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                    </div>
+                    {% else %}
+                    <div class="car-image-container" style="margin-bottom: 1rem; border-radius: 12px; overflow: hidden; height: 180px; background: rgba(255, 255, 255, 0.03); display: flex; align-items: center; justify-content: center;">
+                        <span style="color: var(--text-secondary); font-size: 0.9rem;">No Photo Available</span>
+                    </div>
+                    {% endif %}
+                    <div class="car-title">{{ car.company }} {{ car.car_model }}</div>
+                    <div class="car-price">
+                        ₹ {{ "{:,.0f}".format(car.selling_price) }}
+                    </div>
+                    
+                    <div class="car-details">
+                        <div class="detail-item">
+                            <strong>Year</strong>
+                            {{ car.year }}
+                        </div>
+                        <div class="detail-item">
+                            <strong>Kilometers</strong>
+                            {{ car.kms_driven }} km
+                        </div>
+                        <div class="detail-item">
+                            <strong>Fuel Type</strong>
+                            {{ car.fuel_type }}
+                        </div>
+                        <div class="detail-item">
+                            <strong>Listed On</strong>
+                            {{ car.created_at[:10] }}
+                        </div>
+                    </div>
+                    
+                    <a href="tel:{{ car.contact_number }}" class="contact-btn">📞 {{ car.contact_number }}</a>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <div class="empty-state">
+                <p>No cars are currently available in the marketplace.</p>
+                <br>
+                <a href="/marketplace/post" class="predict-btn" style="text-decoration: none; display: inline-block; width: auto; padding: 1rem 2rem;">Be the First to List a Car!</a>
+            </div>
+            {% endif %}
+
+        </div>
+    </main>
+
+    <script>
+        // Smooth mouse tracking for the background gradient
+        const body = document.getElementById('body');
+        document.addEventListener('mousemove', (e) => {
+            const x = (e.clientX / window.innerWidth) * 100;
+            const y = (e.clientY / window.innerHeight) * 100;
+            body.style.setProperty('--mouse-x', `${x}%`);
+            body.style.setProperty('--mouse-y', `${y}%`);
+        });
+    </script>
+</body>
+</html>
