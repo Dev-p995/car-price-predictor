@@ -137,6 +137,33 @@ def post_car():
     companies = metadata_service.get_all_companies() if metadata_service else []
     return render_template("post_car.html", companies=companies)
 
+@app.route("/marketplace/delete/<string:listing_id>", methods=["POST"])
+def delete_listing(listing_id):
+    """Delete a car listing and its associated photo."""
+    if not marketplace_service:
+        return error_response("Marketplace service is offline.", code=503)
+        
+    listing = marketplace_service.get_listing(listing_id)
+    if not listing:
+        return error_response("Listing not found.", code=404)
+        
+    # Delete photo if it exists
+    if listing.get('photo_filename'):
+        photo_path = os.path.join(app.config['UPLOAD_FOLDER'], listing['photo_filename'])
+        if os.path.exists(photo_path):
+            try:
+                os.remove(photo_path)
+            except Exception as e:
+                logger.error(f"Failed to delete photo {photo_path}: {e}")
+                
+    success = marketplace_service.delete_listing(listing_id)
+    if success:
+        logger.info(f"Marketplace: Deleted listing {listing_id}")
+    else:
+        logger.error(f"Marketplace: Failed to delete listing {listing_id} from database")
+        
+    return redirect(url_for('marketplace'))
+
 if __name__ == "__main__":
     logger.info(f"System: Starting Professional Car Price Predictor on {HOST}:{PORT}")
     app.run(debug=DEBUG, port=PORT, host=HOST)

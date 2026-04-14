@@ -14,6 +14,10 @@ DEBUG = True
 PORT = 5001
 HOST = "0.0.0.0"
 
+# Database Configuration
+MONGO_URI = os.getenv("MONGO_URI", "mongodb://localhost:27017/")
+MONGO_DB_NAME = os.getenv("MONGO_DB_NAME", "car_marketplace")
+
 # Logging Configuration
 logging.basicConfig(
     level=logging.INFO,

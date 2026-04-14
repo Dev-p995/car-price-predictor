@@ -103,13 +103,14 @@
 </head>
 <body id="body">
 
-    <div class="nav-header">
-        <a href="/" class="nav-link">Predictor</a>
-        <a href="/marketplace/post" class="nav-link">Sell Your Car</a>
-    </div>
-
     <main class="main-container">
         <div class="glass-card" id="card">
+        
+            <div class="nav-header">
+                <a href="/" class="nav-link">Predictor</a>
+                <a href="/marketplace/post" class="nav-link">Sell Your Car</a>
+            </div>
+
             <!-- Header Section -->
             <header class="header">
                 <h1>Premium Marketplace</h1>
@@ -154,7 +155,14 @@
                         </div>
                     </div>
                     
-                    <a href="tel:{{ car.contact_number }}" class="contact-btn">📞 {{ car.contact_number }}</a>
+                    <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                        <a href="tel:{{ car.contact_number }}" class="contact-btn" style="flex: 1;">📞 {{ car.contact_number }}</a>
+                        <form action="{{ url_for('delete_listing', listing_id=car.id) }}" method="POST" style="flex: 1;" onsubmit="return confirm('Are you sure you want to delete this listing?');">
+                            <button type="submit" class="contact-btn" style="width: 100%; border-color: rgba(239, 68, 68, 0.4); color: #ef4444; background: rgba(239, 68, 68, 0.05); cursor: pointer;">
+                                🗑️ Delete
+                            </button>
+                        </form>
+                    </div>
                 </div>
                 {% endfor %}
             </div>
